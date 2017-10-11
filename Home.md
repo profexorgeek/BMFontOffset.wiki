@@ -11,4 +11,5 @@ BMFontOffset is a very simple application that allows users to add offsets to th
 
 ### Commandline Syntax
 `BMFontOffset sourceFont.fnt 123 456 destinationFont.fnt`
+
 The above command will offset each character in sourceFont by 123 pixels on the X axis, 456 pixels on the Y axis and save the updated font to destinationFont.fnt
